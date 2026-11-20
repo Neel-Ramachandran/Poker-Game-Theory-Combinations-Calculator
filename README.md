@@ -27,7 +27,7 @@ so your system's normal temp-file cleanup is what eventually removes it.
 ## What it does
 
 - Poker table drawn in SVG with all 8 seats and a position selector (seats before yours auto-fold, and you can click any seat to toggle it folded/active)
-- A 13x13 hand grid where you can drag to select ranges or type them in (like `TT+, AQs+`, `99-66`, `K9s-K6s`). Both views stay in sync; typing several comma-separated groups merges them into one combined range on the grid
+- A 13x13 hand grid where you can drag to select ranges or type them in (like `TT+, AQs+`, `99-66`, `K9s-K6s`). Both views stay in sync; typing several comma-separated groups merges them into one combined range on the grid. Starting a drag on an already-selected cell deselects every cell you drag over instead of adding to the selection
 - Combo counts recounted card-by-card for the cards you're holding (blockers)
 - Per-seat probability bars showing how likely at least one opponent has a given hand
 - Your equity vs the opponent range if you get all-in preflop, both heads-up and against every active (non-folded) seat combined (Monte Carlo, 40k simulated boards)
